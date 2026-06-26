@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🧠 Brain brawl</title>
+    <meta
+      name="description"
+      content="A fun quiz game with streaks, leaderboard and difficulty levels!"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <button id="theme-toggle">☀️ Light Mode</button>
+
+    <!-- START SCREEN -->
+    <div id="start-screen">
+      <h1>🧠 Brain brawl</h1>
+      <input type="text" id="player-name" placeholder="Enter your name" />
+      <select id="category-select">
+        <option value="9">🌍 General Knowledge</option>
+        <option value="18">💻 Computers</option>
+        <option value="17">🔬 Science</option>
+        <option value="23">📚 History</option>
+        <option value="21">⚽ Sports</option>
+        <option value="11">🎬 Movies</option>
+      </select>
+      <div id="difficulty-select">
+        <button class="diff-btn active" data-level="easy">🟢 Easy</button>
+        <button class="diff-btn" data-level="medium">🟡 Medium</button>
+        <button class="diff-btn" data-level="hard">🔴 Hard</button>
+      </div>
+      <button id="start-btn">Start Quiz</button>
+    </div>
+
+    <!-- QUIZ SCREEN -->
+    <div id="quiz-screen" class="hidden">
+      <div id="timer">⏱ <span id="time-left">15</span>s</div>
+      <div id="question-number">Question 1 of 10</div>
+      <div id="progress-bar-container">
+        <div id="progress-bar"></div>
+      </div>
+      <div id="question-text">Question goes here</div>
+      <div id="answers"></div>
+      <div id="score-display">Score: 0</div>
+      <div id="streak-display"></div>
+    </div>
+
+    <!-- RESULT SCREEN -->
+    <div id="result-screen" class="hidden">
+      <h2>Game Over!</h2>
+      <p id="final-score"></p>
+      <div id="grade"></div>
+      <div id="summary"></div>
+      <button id="review-btn">📋 Review Answers</button>
+      <div id="review-section" class="hidden">
+        <ol id="review-list"></ol>
+      </div>
+      <button id="restart-btn">🔄 Play Again</button>
+      <h3>🏆 Leaderboard</h3>
+      <ol id="leaderboard"></ol>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
